@@ -1,0 +1,31 @@
+/* mbed Microcontroller Library
+ * Copyright (c) 2019 ARM Limited
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+#include "mbed.h"
+
+
+// Blinking rate in milliseconds
+#define BLINKING_RATE     500ms
+
+    DigitalOut pin1(LED1);
+    DigitalOut pin2(LED2);
+    DigitalOut pin3(LED3);
+
+int main()
+{
+    // Initialise the digital pin LED1 as an output
+
+
+    while (true) {
+        pin1 = !pin1;
+        ThisThread::sleep_for(BLINKING_RATE);
+
+        pin2 = !pin2;
+        ThisThread::sleep_for(BLINKING_RATE);
+
+        pin3 = !pin3;
+        ThisThread::sleep_for(BLINKING_RATE);
+    }
+}
